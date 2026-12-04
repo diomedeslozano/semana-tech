@@ -1,0 +1,30 @@
+DECLARACIÓN DE AUTORÍA Y VERIFICACIÓN TÉCNICA
+Práctica final: Semana Tech 2027
+Módulo 0373 - Lenguajes de Marcas y Sistemas de Gestión de Información (UT2 HTML5 y UT3 CSS)
+
+DATOS DEL ALUMNADO
+- Nombre y apellidos: Juan Brian Sanchez Cuneo
+- Número de lista: 1
+- Carpeta de entrega: sanchez_bryan_1
+- Archivo de entrega: 1_sanchez_bryan.zip
+- Fuente de títulos asignada: Poppins (fuentes/poppins-latin-700-normal.woff2)
+- Fuente de cuerpo asignada: Inter (fuentes/inter-latin-400-normal.woff2 y fuentes/inter-latin-700-normal.woff2)
+- Fecha de entrega: 26/11/2026
+
+VERIFICACIÓN DE ESTÁNDARES W3C
+- Fecha de validación en https://validator.w3.org/: 26/11/2026
+- index.html: 0 errores.
+- programa.html: 0 errores.
+- inscripcion.html: 0 errores.
+- estilos.css: validado en https://jigsaw.w3.org/css-validator/ con 0 errores.
+
+COMPROBACIÓN DE REQUISITOS TÉCNICOS
+- Sin JavaScript, sin librerías ni frameworks CSS, sin estilos en línea ni bloques <style>, sin !important y sin recursos externos (CDNs o Google Fonts).
+- Uso exclusivo de propiedades CSS permitidas en la UT3 (sin float, box-shadow, transition, animation, transform, variables CSS, calc(), clamp(), grid-template-areas ni background-image).
+- Selectores y técnicas UT3 verificadas: @font-face local, :hover, :focus, :nth-child(even), :first-child, :not(.hero), ::before con content, accent-color, Flexbox, Grid repeat(3, 1fr), position sticky/relative/absolute y única media query @media (max-width: 700px).
+
+DECLARACIÓN FORMAL DE AUTORÍA
+Declaro bajo mi responsabilidad que el código HTML5 y CSS entregado en esta práctica ha sido desarrollado de manera personal, que comprendo íntegramente cada etiqueta, selector y regla aplicada, y que estoy en condiciones de explicar y justificar cualquier parte del proyecto durante la defensa oral de 8 minutos ante el profesorado del módulo.
+
+Firma del alumno/a: Bryan Sanchez
+Fecha: 26/11/2026

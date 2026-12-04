@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario de inscripción a la Semana Tech 2027 del IES Bahía de Cádiz para reservar plaza en los talleres de informática.">
+  <title>Inscripción · Semana Tech 2027</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="marca">
+      <img src="img/logo.svg" alt="" width="40" height="40">
+      <span>Semana Tech</span>
+    </a>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="programa.html">Programa</a>
+      <a href="inscripcion.html" class="activo">Inscripción</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="cabecera-pagina">
+      <h1>Inscripción</h1>
+      <p>Rellena el formulario. Los campos con asterisco son obligatorios.</p>
+    </div>
+
+    <div class="contenedor">
+      <form action="#" method="post" class="formulario">
+        <label for="nombre">Nombre y apellidos *</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico *</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="curso">Curso *</label>
+        <select id="curso" name="curso" required>
+          <option value="" disabled selected>Elige tu curso…</option>
+          <option value="1dam">1.º DAM</option>
+          <option value="2dam">2.º DAM</option>
+          <option value="1daw">1.º DAW</option>
+          <option value="2daw">2.º DAW</option>
+        </select>
+
+        <fieldset class="campo-casillas">
+          <legend>Talleres que te interesan</legend>
+          <label for="robotica">
+            <input type="checkbox" id="robotica" name="talleres" value="robotica">
+            Robótica
+          </label>
+          <label for="git">
+            <input type="checkbox" id="git" name="talleres" value="git">
+            Git
+          </label>
+          <label for="seguridad">
+            <input type="checkbox" id="seguridad" name="talleres" value="seguridad">
+            Seguridad
+          </label>
+          <label for="redes">
+            <input type="checkbox" id="redes" name="talleres" value="redes">
+            Redes
+          </label>
+        </fieldset>
+
+        <label for="comentarios">Comentarios</label>
+        <textarea id="comentarios" name="comentarios" rows="4"></textarea>
+
+        <button type="submit" class="boton-enviar">Enviar inscripción</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2027 Semana Tech &middot; IES Bahía de Cádiz &middot; <a href="mailto:semanatech@iesbahia.example">semanatech@iesbahia.example</a></p>
+    <p>Maquetado por: Bryan Sanchez &middot; Nº de lista 1</p>
+  </footer>
+</body>
+</html>
